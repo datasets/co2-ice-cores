@@ -123,8 +123,12 @@
         "marginLeft": 56,
         "x": {
           "label": "Thousand years before 1950",
+          "type": "linear",
           "reverse": true,
-          "grid": false
+          "domain": [
+            810,
+            0
+          ]
         },
         "y": {
           "grid": true,
@@ -186,7 +190,8 @@
             "textAnchor": "middle",
             "fontSize": 11
           }
-        ]
+        ],
+        "marginRight": 20
       }
     }
   ]
