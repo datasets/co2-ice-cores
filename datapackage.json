@@ -1,7 +1,7 @@
 {
   "name": "co2-ice-cores",
   "title": "Atmospheric CO2 over 800,000 Years, from Antarctic Ice Cores",
-  "description": "Carbon dioxide in the air for the last 800,000 years, measured in bubbles of ancient air trapped in Antarctic ice. Through eight ice-age cycles CO2 swung between about 175 and 300 parts per million and never went higher; it passed 300 around 1910 and the Mauna Loa annual mean reached 427 in 2025. The standard ice-core composite (Bereiter et al. 2015, from NOAA), with the Mauna Loa annual record alongside for the present day.",
+  "description": "Carbon dioxide in the air for the last 800,000 years, measured in bubbles of ancient air trapped in Antarctic ice. Through eight ice-age cycles CO2 swung between about 175 and 300 parts per million, and no sample before the industrial era is higher; it passed 300 around 1910 and the Mauna Loa annual mean reached 427 in 2025. The standard ice-core composite (Bereiter et al. 2015, from NOAA), with the Mauna Loa annual record alongside for the present day.",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0 (our label). Ice-core composite: Bereiter et al. (2015), distributed by NOAA NCEI / World Data Service for Paleoclimatology, which asks users to cite the publication; measurements are facts. Mauna Loa annual means: NOAA GML, US government work, made freely available with a request for citation.",
+      "title": "Creative Commons Attribution 4.0 (our label for this compilation; adds no restriction to the underlying public-domain measurements). Ice-core composite: Bereiter et al. (2015), distributed by NOAA NCEI / World Data Service for Paleoclimatology, which asks users to cite it. Mauna Loa annual means: NOAA GML and Scripps Institution of Oceanography, made freely available with a request for citation.",
       "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
@@ -58,7 +58,7 @@
           {
             "name": "thousand_years_before_1950",
             "type": "number",
-            "description": "The same age in thousands of years, for charting."
+            "description": "The same age in thousands of years, rounded to 0.001, for charting."
           },
           {
             "name": "year",
@@ -73,7 +73,7 @@
           {
             "name": "uncertainty_ppm",
             "type": "number",
-            "description": "One standard deviation of the measurement, ppm; where a record gives none, the average for its system or record."
+            "description": "One standard deviation of the mean, ppm; where a record gives none, the average for its system or record."
           }
         ],
         "primaryKey": [
@@ -97,7 +97,7 @@
           {
             "name": "co2_ppm",
             "type": "number",
-            "description": "Annual mean CO2 concentration at Mauna Loa Observatory, Hawaii, parts per million (dry air mole fraction)."
+            "description": "Annual mean CO2 concentration at Mauna Loa Observatory, Hawaii, parts per million (dry air mole fraction). From December 2022 to 4 July 2023, after the Mauna Loa eruption, measurements came from Maunakea."
           },
           {
             "name": "uncertainty_ppm",
@@ -114,7 +114,7 @@
   "views": [
     {
       "name": "co2-800000-years",
-      "title": "For 800,000 years CO2 stayed between 175 and 300 ppm; in 2025 it averaged 427",
+      "title": "Before industry, CO2 in the ice never topped 300 ppm in 800,000 years; in 2025 it averaged 427",
       "description": "CO2 in Antarctic ice cores, parts per million, by age in thousands of years before 1950. Dashed line: the 2025 annual mean at Mauna Loa, Hawaii.",
       "resourceName": "co2-ice-core",
       "specType": "plot",
@@ -122,7 +122,7 @@
         "height": 380,
         "marginLeft": 56,
         "x": {
-          "label": "Thousand years ago",
+          "label": "Thousand years before 1950",
           "reverse": true,
           "grid": false
         },
