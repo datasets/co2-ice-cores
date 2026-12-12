@@ -1,0 +1,193 @@
+{
+  "name": "co2-ice-cores",
+  "title": "Atmospheric CO2 over 800,000 Years, from Antarctic Ice Cores",
+  "description": "Carbon dioxide in the air for the last 800,000 years, measured in bubbles of ancient air trapped in Antarctic ice. Through eight ice-age cycles CO2 swung between about 175 and 300 parts per million and never went higher; it passed 300 around 1910 and the Mauna Loa annual mean reached 427 in 2025. The standard ice-core composite (Bereiter et al. 2015, from NOAA), with the Mauna Loa annual record alongside for the present day.",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "CO2 800000 years",
+    "ice core CO2",
+    "EPICA Dome C",
+    "Vostok ice core",
+    "atmospheric carbon dioxide history",
+    "paleoclimate CO2",
+    "ice ages carbon dioxide",
+    "CO2 ppm long-term",
+    "Bereiter 2015 composite",
+    "Mauna Loa CO2 annual"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (our label). Ice-core composite: Bereiter et al. (2015), distributed by NOAA NCEI / World Data Service for Paleoclimatology, which asks users to cite the publication; measurements are facts. Mauna Loa annual means: NOAA GML, US government work, made freely available with a request for citation.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bereiter et al. (2015), Antarctic Ice Cores Revised 800KYr CO2 Data, NOAA NCEI Paleoclimatology (antarctica2015co2composite.txt)",
+      "path": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/antarctica2015co2composite.txt"
+    },
+    {
+      "title": "NOAA NCEI study page 17975",
+      "path": "https://www.ncei.noaa.gov/access/paleo-search/study/17975"
+    },
+    {
+      "title": "NOAA Global Monitoring Laboratory, Mauna Loa CO2 annual mean (co2_annmean_mlo.csv)",
+      "path": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "path": "data/co2-ice-core.csv",
+      "name": "co2-ice-core",
+      "title": "CO2 in Antarctic ice cores, 806,000 years ago to 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "years_before_1950",
+            "type": "number",
+            "description": "Age of the trapped air in years before 1950 (negative values are after 1950). AICC2012 chronology, except Law Dome, WAIS and Siple Dome."
+          },
+          {
+            "name": "thousand_years_before_1950",
+            "type": "number",
+            "description": "The same age in thousands of years, for charting."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year, 1950 minus the age, rounded; astronomical numbering (0 = 1 BC, -1000 = 1001 BC)."
+          },
+          {
+            "name": "co2_ppm",
+            "type": "number",
+            "description": "Atmospheric CO2 concentration, parts per million by volume (corrected values from the composite)."
+          },
+          {
+            "name": "uncertainty_ppm",
+            "type": "number",
+            "description": "One standard deviation of the measurement, ppm; where a record gives none, the average for its system or record."
+          }
+        ],
+        "primaryKey": [
+          "years_before_1950"
+        ]
+      }
+    },
+    {
+      "path": "data/co2-mauna-loa-annual.csv",
+      "name": "co2-mauna-loa-annual",
+      "title": "CO2 at Mauna Loa, annual mean, 1959 to 2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year."
+          },
+          {
+            "name": "co2_ppm",
+            "type": "number",
+            "description": "Annual mean CO2 concentration at Mauna Loa Observatory, Hawaii, parts per million (dry air mole fraction)."
+          },
+          {
+            "name": "uncertainty_ppm",
+            "type": "number",
+            "description": "Estimated uncertainty of the annual mean, ppm."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "co2-800000-years",
+      "title": "For 800,000 years CO2 stayed between 175 and 300 ppm; in 2025 it averaged 427",
+      "description": "CO2 in Antarctic ice cores, parts per million, by age in thousands of years before 1950. Dashed line: the 2025 annual mean at Mauna Loa, Hawaii.",
+      "resourceName": "co2-ice-core",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "label": "Thousand years ago",
+          "reverse": true,
+          "grid": false
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            150,
+            450
+          ],
+          "label": "CO2, parts per million"
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 427.35
+              }
+            ],
+            "y": "v",
+            "stroke": "#b91c1c",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "thousand_years_before_1950",
+            "y": "co2_ppm",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "v": 427.35,
+                "k": 0,
+                "label": "2025: 427 ppm (Mauna Loa)"
+              }
+            ],
+            "x": "k",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "textAnchor": "end",
+            "fontSize": 11,
+            "fill": "#b91c1c"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "v": 298.6,
+                "k": 335.1,
+                "label": "Highest before industry: 299 ppm, 335,000 years ago"
+              }
+            ],
+            "x": "k",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "textAnchor": "middle",
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  ]
+}
