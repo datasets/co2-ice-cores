@@ -1,4 +1,4 @@
-Antarctic ice holds bubbles of old air, and measuring the carbon dioxide in them gives the air's CO2 going back 800,000 years. Through eight ice-age cycles it swung between about 175 parts per million in the coldest spells and 300 in the warmest; no sample before the industrial era is higher. It crossed 300 around 1910. In 2025 the annual mean at Mauna Loa, Hawaii, was 427.
+The air in 2025 held over 40% more carbon dioxide than at any time in the 800,000 years before industry. Antarctic ice holds bubbles of old air, and measuring the carbon dioxide in them gives the air's CO2 going back 800,000 years. Through eight ice-age cycles it swung between about 175 parts per million in the coldest spells and 300 in the warmest; no sample before the industrial era is higher. It crossed 300 around 1910. In 2025 the annual mean at Mauna Loa, Hawaii, was 427.
 
 ## What stands out
 

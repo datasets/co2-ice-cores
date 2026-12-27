@@ -1,7 +1,7 @@
 {
   "name": "co2-ice-cores",
   "title": "Atmospheric CO2 over 800,000 Years, from Antarctic Ice Cores",
-  "description": "Carbon dioxide in the air for the last 800,000 years, measured in bubbles of ancient air trapped in Antarctic ice. Through eight ice-age cycles CO2 swung between about 175 and 300 parts per million, and no sample before the industrial era is higher; it passed 300 around 1910 and the Mauna Loa annual mean reached 427 in 2025. The standard ice-core composite (Bereiter et al. 2015, from NOAA), with the Mauna Loa annual record alongside for the present day.",
+  "description": "The air in 2025 held over 40% more carbon dioxide than at any time in the 800,000 years before industry. Measured in bubbles of ancient air trapped in Antarctic ice. Through eight ice-age cycles CO2 swung between about 175 and 300 parts per million, and no sample before the industrial era is higher; it passed 300 around 1910 and the Mauna Loa annual mean reached 427 in 2025. The standard ice-core composite (Bereiter et al. 2015, from NOAA), with the Mauna Loa annual record alongside for the present day.",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
